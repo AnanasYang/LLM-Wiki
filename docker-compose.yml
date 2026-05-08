@@ -1,0 +1,15 @@
+services:
+  llm-wiki:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    ports:
+      - "3001:3000"
+    volumes:
+      - llm-wiki-data:/data
+    environment:
+      - DATA_DIR=/data
+    restart: unless-stopped
+
+volumes:
+  llm-wiki-data:
