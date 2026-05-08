@@ -74,7 +74,7 @@ PersonalDev/
 # 构建并启动
 docker compose up --build -d
 
-# 访问 http://localhost:3001
+# 访问 http://localhost:3000
 
 # 查看日志
 docker compose logs -f
